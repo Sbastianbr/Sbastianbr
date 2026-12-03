@@ -1,6 +1,6 @@
 <h1 align="center">Sebastián Bravo</h1>
 <p align="center"><strong>Web Designer &amp; Developer · Founder of SEBNIX</strong></p>
-<p align="center">Chilean creator based in Poland</p>
+<p align="center">🇨🇱 Chilean creator based in Poland 🇵🇱</p>
 
 <p align="center">
   <a href="https://sebnix.com/en/">
