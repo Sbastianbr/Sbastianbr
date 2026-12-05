@@ -1,0 +1,29 @@
+name: Refresh public contribution calendar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 6 * * *'
+  push:
+    paths:
+      - '.github/workflows/update-contributions.yml'
+      - 'scripts/generate-contributions.mjs'
+permissions:
+  contents: write
+concurrency:
+  group: sebnix-public-calendar
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/generate-contributions.mjs
+      - name: Save updated public calendar
+        run: |
+          git add assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public contribution calendar"
+          git push
