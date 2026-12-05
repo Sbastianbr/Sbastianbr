@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://sebnix.com/en/">
-    <img src="https://sebnix.com/assets/sebnix-social-v118-2-en.png" alt="SEBNIX — Web Design &amp; Development" width="850">
+    <img src="./e05f7d1d-2474-4b1f-a510-b21aa7ae6070.png" alt="SEBNIX — Sebastián Bravo, Web Designer &amp; Developer, Founder. Design with purpose. Build with care." width="100%">
   </a>
 </p>
 
